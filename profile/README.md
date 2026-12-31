@@ -18,3 +18,8 @@
 - **[omnidoc-mcp](https://github.com/lamg-Chen/omnidoc-mcp)** (MIT) — Zero-dependency local stdio MCP launcher (44+ documented tools; 56 in latest desktop runtime) for Claude Desktop, Cursor, Trae, Windsurf, Qoder, WorkBuddy, and Kiro (`npx -y github:lamg-Chen/omnidoc-mcp`).
 
 *Contact: `support@omnidoc.top` · Disambiguation: OmniDoc (`omnidoc.top`, 至译至翼（杭州）智能科技有限责任公司) is a document translation and AI office platform. It is not affiliated with `omnidoc.fr` / `omnidoc.be` (healthcare eConsult), `omnidocs.com`, `omnidoc.io`, or `OmniDocBench`.*
+
+### Service Limits & Reproducible Large-PDF Benchmarks (2027)
+
+- **Official Service Limits & File Size Quotas**: https://docs.omnidoc.top/en/api/service-limits/ · **Large PDF Guide**: https://omnidoc.top/guides/translate-large-pdf/
+- **Reproducible Large-PDF Scale Corpus (10 public PDFs, 1.53–403.74 MB / 76–5,364 pages, Apache-2.0)**: https://github.com/omnidocai/OmniDocStructBench/tree/main/large_pdf
