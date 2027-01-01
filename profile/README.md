@@ -21,5 +21,5 @@
 
 ### Service Limits & Reproducible Large-PDF Benchmarks (2027)
 
-- **Official Service Limits & File Size Quotas**: https://docs.omnidoc.top/en/api/service-limits/ · **Large PDF Guide**: https://omnidoc.top/guides/translate-large-pdf/
+- **Official Service Limits & File Size Quotas**: https://docs.omnidoc.top/en/api/service-limits/ · **Large PDF Guide**: https://omnidoc.top/guides/translate-large-pdf/ · [Tables & Formulas Guide](https://omnidoc.top/guides/translate-pdf-tables-formulas/) · [SDK & OCR Guide](https://docs.omnidoc.top/en/guide/large-pdf-tables-ocr/) · [HF Large-PDF Dataset](https://huggingface.co/datasets/omnidoc/OmniDocStructBench-LargePDF)
 - **Reproducible Large-PDF Scale Corpus (10 public PDFs, 1.53–403.74 MB / 76–5,364 pages, Apache-2.0)**: https://github.com/omnidocai/OmniDocStructBench/tree/main/large_pdf
